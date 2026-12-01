@@ -150,60 +150,33 @@ The Power BI dashboard provides an interactive view of startup profitability.
 
 ![Startup Profit Analysis Dashboard](powerbi/startup_profit_analysis_dashboard.png)
 
-## 📁 Project Structure
+## Charts
+
+| R&D Spend vs Profit | Marketing Spend vs Profit |
+|---|---|
+| ![R&D Spend vs Profit](screenshots/rd_spend_vs_profit.png) | ![Marketing Spend vs Profit](screenshots/marketing_spend_vs_profit.png) |
+| **Administration vs Profit** | **Average Profit by State** |
+| ![Administration vs Profit](screenshots/administration_spend_vs_profit.png) | ![Average Profit by State](screenshots/average_profit_by_state.png) |
+
+## Project Structure
 
 ```text
-PRDA-01_Profit_Analysis/
-│
+PRDA-01-Startup-Profit-Analysis/
+├── README.md
 ├── data/
 │   ├── profit_analysis_capstone.csv
 │   └── startups.csv
-│
 ├── python/
 │   └── PRDA-01_Profit_Analysis.ipynb
-│
 ├── powerbi/
-│   ├── PRDA-01_Startup_Profit_Analysis.pbix
+│   ├── PRDA-01_Startup_profit_analysis.pbix
 │   └── startup_profit_analysis_dashboard.png
-│
-└── README.md
+├── report/
+│   ├── model_metrics.csv
+│   └── regression_coefficients.csv
+└── screenshots/
+    ├── administration_spend_vs_profit.png
+    ├── average_profit_by_state.png
+    ├── marketing_spend_vs_profit.png
+    └── rd_spend_vs_profit.png
 ```
-
-## 🚀 Project Workflow
-
-```text
-Raw Startup Data
-       ↓
-Data Cleaning & Validation
-       ↓
-Exploratory Data Analysis
-       ↓
-Correlation Analysis
-       ↓
-State-wise Profit Analysis
-       ↓
-Multiple Linear Regression
-       ↓
-Model Evaluation
-       ↓
-Business Insights
-       ↓
-Power BI Dashboard
-       ↓
-GitHub Portfolio
-```
-
-## 📌 Conclusion
-
-The analysis indicates that **R&D Spend is the strongest predictor of startup Profit** within this dataset, while Marketing Spend also demonstrates a positive relationship with profitability.
-
-The combination of Python statistical analysis, regression modeling, and Power BI visualization provides an end-to-end analytical workflow from raw data to business insights.
-
-## 👩‍💻 Project Author
-
-**Shirshika**
-
-Data Analytics Portfolio Project — PRDA-01
-
-**Skills demonstrated:**  
-Python | Pandas | Data Analysis | Statistical Analysis | Regression | Data Visualization | Power BI | Business Intelligence
